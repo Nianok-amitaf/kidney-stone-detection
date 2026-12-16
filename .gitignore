@@ -1,0 +1,29 @@
+# Private hospital data: never commit
+data/local/
+data/combined/
+*.dcm
+*.DCM
+*.dicom
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.ipynb_checkpoints/
+.env
+
+# React
+node_modules/
+frontend/build/
+frontend/dist/
+
+# Outputs
+runs/
+uploads/
+outputs/
+*.cache
+.DS_Store
+Thumbs.db
+data/*.zip
+models/epoch*.pt
